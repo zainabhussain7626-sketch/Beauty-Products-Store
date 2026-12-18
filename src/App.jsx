@@ -1,9 +1,7 @@
-
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const initialProducts = [
-  {
+const initialProducts = [{
     id: 1,
     name: "Glow Face Serum",
     category: "Skincare",
